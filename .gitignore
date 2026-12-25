@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# Training artifacts & checkpoints
+checkpoints/
+exp_ckpts/
+logs/
+results/
+*.ckpt
+*.pth
+*.pt
+*.onnx
+
+# Datasets
+data/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
